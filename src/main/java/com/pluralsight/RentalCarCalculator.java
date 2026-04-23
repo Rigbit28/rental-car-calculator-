@@ -36,7 +36,7 @@ public class RentalCarCalculator {
 
         double price = 29.99;
         price *= daysOfUse;
-
+d
 
 
     }
